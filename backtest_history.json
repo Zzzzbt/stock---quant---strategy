@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1756299308",
+    "timestamp": "2025-08-27 20:55:08",
+    "stock_code": "sh.600519",
+    "stock_name": "贵州茅台_sh.600519",
+    "start_date": "2024-08-27",
+    "end_date": "2025-08-27",
+    "strategy_choice": "比较所有策略",
+    "files": [
+      "d:\\数有引力面试题2\\data_folder\\贵州茅台_sh.600519_2024-08-27_2025-08-27.csv",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_收盘价走势图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_SMA交叉策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_MACD策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_RSI策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_布林带策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_策略比较结果.png"
+    ]
+  },
+  {
+    "id": "1756299284",
+    "timestamp": "2025-08-27 20:54:44",
+    "stock_code": "sh.600519",
+    "stock_name": "贵州茅台_sh.600519",
+    "start_date": "2022-08-27",
+    "end_date": "2025-08-27",
+    "strategy_choice": "比较所有策略",
+    "files": [
+      "d:\\数有引力面试题2\\data_folder\\贵州茅台_sh.600519_2022-08-27_2025-08-27.csv",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_收盘价走势图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_SMA交叉策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_MACD策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_RSI策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_布林带策略_详细回测图.png",
+      "d:\\数有引力面试题2\\chart_folder\\贵州茅台_sh.600519_策略比较结果.png"
+    ]
+  }
+]
